@@ -900,7 +900,8 @@
       "features": ["light", "switch"],
       "official": false,
       "custom": true,
-      "supports_backup": false,
+      "supports_backup": true,
+      "backup_min_version": "0.4.1",
       "driver_id": "uc-intg-govee"
     },
     {
