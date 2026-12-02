@@ -205,19 +205,6 @@
       "driver_id": "anthemav"
     },
     {
-      "id": "uc-intg-bond",
-      "name": "Bond Bridge",
-      "description": "Custom integration to control your Bond smart bridge via Unfolded Circle Remote",
-      "author": "Meir Miyara",
-      "repository": "https://github.com/mase1981/uc-intg-bond",
-      "categories": ["home-automation"],
-      "features": ["light", "switch", "cover"],
-      "official": false,
-      "custom": true,
-      "supports_backup": false,
-      "driver_id": "uc_intg_bond"
-    },
-    {
       "id": "uc-intg-cctv",
       "name": "CCTV",
       "description": "CCTV camera integration",
@@ -244,19 +231,6 @@
       "supports_backup": true,
       "backup_min_version": "2.0.0",
       "driver_id": "uc-intg-emby"
-    },
-    {
-      "id": "uc-intg-emotiva",
-      "name": "Emotiva",
-      "description": "Emotiva processor/amplifier integration",
-      "author": "Meir Miyara",
-      "repository": "https://github.com/mase1981/uc-intg-emotiva",
-      "categories": ["av-receiver"],
-      "features": ["media_player"],
-      "official": false,
-      "custom": true,
-      "supports_backup": false,
-      "driver_id": "emotiva"
     },
     {
       "id": "uc-intg-hdfury",
@@ -327,19 +301,6 @@
       "supports_backup": true,
       "backup_min_version": "2.0.0",
       "driver_id": "lmserver"
-    },
-    {
-      "id": "uc-intg-madvr",
-      "name": "MadVR",
-      "description": "MadVR video processor integration",
-      "author": "Meir Miyara",
-      "repository": "https://github.com/mase1981/uc-intg-madvr",
-      "categories": ["video-processor"],
-      "features": ["switch"],
-      "official": false,
-      "custom": true,
-      "supports_backup": false,
-      "driver_id": "madvr"
     },
     {
       "id": "uc-intg-musiccast",
@@ -452,19 +413,6 @@
       "driver_id": "spotify"
     },
     {
-      "id": "uc-intg-steam",
-      "name": "Steam",
-      "description": "Steam gaming platform integration",
-      "author": "Meir Miyara",
-      "repository": "https://github.com/mase1981/uc-intg-steam",
-      "categories": ["gaming"],
-      "features": ["sensor"],
-      "official": false,
-      "custom": true,
-      "supports_backup": false,
-      "driver_id": "uc-intg-steam"
-    },
-    {
       "id": "uc-intg-synology-system",
       "name": "Synology System",
       "description": "Synology NAS system integration",
@@ -574,32 +522,6 @@
       "supports_backup": true,
       "backup_min_version": "2.0.0",
       "driver_id": "jellyfin"
-    },
-    {
-      "id": "uc-intg-govee",
-      "name": "Govee",
-      "description": "Govee Smart Device Integration",
-      "author": "Meir Miyara",
-      "repository": "https://github.com/mase1981/uc-intg-govee",
-      "categories": ["home-automation"],
-      "features": ["light", "switch"],
-      "official": false,
-      "custom": true,
-      "supports_backup": false,
-      "driver_id": "govee"
-    },
-    {
-      "id": "uc-intg-vlcmedia",
-      "name": "VLC",
-      "description": "VLC Media Player Integration",
-      "author": "Meir Miyara",
-      "repository": "https://github.com/mase1981/uc-intg-vlcmedia",
-      "categories": ["media-player"],
-      "features": ["media_player"],
-      "official": false,
-      "custom": true,
-      "supports_backup": false,
-      "driver_id": "vlcmedia"
     },
     {
       "id": "uc-intg-panasonicviera",
@@ -757,32 +679,6 @@
       "supports_backup": true,
       "backup_min_version": "2.0.0",
       "driver_id": "uc-intg-epson-pj"
-    },
-    {
-      "id": "uc-intg-nanoleaf",
-      "name": "Nanoleaf Smart Lighting",
-      "description": "Integration for Nanoleaf lights",
-      "author": "Meir Miyara",
-      "repository": "https://github.com/mase1981/uc-intg-nanoleaf",
-      "categories": ["lighting"],
-      "features": ["lighting", "sensor"],
-      "official": false,
-      "custom": true,
-      "supports_backup": false,
-      "driver_id": "uc_intg_nanoleaf"
-    },
-    {
-      "id": "uc-intg-nasa",
-      "name": "NASA Mission Control",
-      "description": "Integration for NASA data feeds",
-      "author": "Meir Miyara",
-      "repository": "https://github.com/mase1981/uc-intg-nasa",
-      "categories": ["utility"],
-      "features": ["media_player"],
-      "official": false,
-      "custom": true,
-      "supports_backup": false,
-      "driver_id": "uc_intg_nasa"
     },
     {
       "id": "uc-intg-knx",
@@ -965,6 +861,118 @@
       "custom": true,
       "supports_backup": true,
       "driver_id": "sports"
+    },
+    {
+      "id": "uc-intg-bond",
+      "name": "Bond Bridge",
+      "description": "Custom integration to control your Bond smart bridge via Unfolded Circle Remote",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/uc-intg-bond",
+      "categories": ["home-automation"],
+      "features": ["light", "switch", "cover"],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "backup_min_version": "1.1.0",
+      "driver_id": "uc_intg_bond"
+    },
+    {
+      "id": "uc-intg-emotiva",
+      "name": "Emotiva",
+      "description": "Emotiva processor/amplifier integration",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/uc-intg-emotiva",
+      "categories": ["av-receiver"],
+      "features": ["media_player"],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "backup_min_version": "1.1.0",
+      "driver_id": "emotiva"
+    },
+    {
+      "id": "uc-intg-govee",
+      "name": "Govee",
+      "description": "Govee Smart Device Integration",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/uc-intg-govee",
+      "categories": ["home-automation"],
+      "features": ["light", "switch"],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "backup_min_version": "0.4.1",
+      "driver_id": "uc-intg-govee"
+    },
+    {
+      "id": "uc-intg-madvr",
+      "name": "MadVR",
+      "description": "MadVR video processor integration",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/uc-intg-madvr",
+      "categories": ["video-processor"],
+      "features": ["switch"],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "backup_min_version": "2.2.0",
+      "driver_id": "madvr"
+    },
+    {
+      "id": "uc-intg-nanoleaf",
+      "name": "Nanoleaf Smart Lighting",
+      "description": "Integration for Nanoleaf lights",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/uc-intg-nanoleaf",
+      "categories": ["lighting"],
+      "features": ["lighting", "sensor"],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "backup_min_version": "0.2.0",
+      "driver_id": "uc_intg_nanoleaf"
+    },
+    {
+      "id": "uc-intg-nasa",
+      "name": "NASA Mission Control",
+      "description": "Integration for NASA data feeds",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/uc-intg-nasa",
+      "categories": ["utility"],
+      "features": ["media_player"],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "backup_min_version": "0.2.0",
+      "driver_id": "uc_intg_nasa"
+    },
+    {
+      "id": "uc-intg-steam",
+      "name": "Steam",
+      "description": "Steam gaming platform integration",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/uc-intg-steam",
+      "categories": ["gaming"],
+      "features": ["sensor"],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "backup_min_version": "1.1.0",
+      "driver_id": "uc-intg-steam"
+    },
+    {
+      "id": "uc-intg-vlcmedia",
+      "name": "VLC",
+      "description": "VLC Media Player Integration",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/uc-intg-vlcmedia",
+      "categories": ["media-player"],
+      "features": ["media_player"],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "backup_min_version": "1.1.0",
+      "driver_id": "uc_intg_vlcmedia"
     },
     {
       "id": "uc-intg-stormaudio",
