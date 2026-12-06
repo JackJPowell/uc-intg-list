@@ -1655,6 +1655,28 @@
       "driver_id": "appletv_rs",
       "asset_pattern": "-aarch64\\.tar\\.gz$"
     },
+        {
+      "id": "uc-intg-denonmarantz-rs",
+      "name": "Denon and Marantz with HEOS",
+      "description": "Denon and Marantz integration with HEOS support",
+      "author": "theodicean",
+      "repository": "https://github.com/henrikwidlund/uc-intg-denonmarantz",
+      "categories": ["media-player", "streaming", "av-receiver", "audio"],
+      "features": [
+        "media_player",
+        "remote",
+        "select",
+        "sensor",
+        "switch",
+        "number"
+      ],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "backup_min_version": "0.0.1",
+      "driver_id": "denonavr_rs",
+      "asset_pattern": "-aarch64\\.tar\\.gz$"
+    },
     {
       "id": "uc-intg-hyperion",
       "name": "AudioControl Hyperion Apr16",
