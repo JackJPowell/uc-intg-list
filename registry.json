@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "version": "1.0.0",
   "description": "Community custom integrations registry for Unfolded Circle Remote. Official integrations delivered with firmware are read-only and not managed by this registry.",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-13",
   "integrations": [
     {
       "id": "uc-intg-broadlink",
@@ -1701,6 +1701,19 @@
       "official": false,
       "custom": true,
       "driver_id": "uc-intg-hyperion"
+    },
+    {
+      "id": "uc-intg-ambeo",
+      "name": "Sennheiser AMBEO Soundbar Plus and Mini",
+      "description": "Local control of the Sennheiser AMBEO Soundbar Plus and Mini, incl. the received audio format. The AMBEO Soundbar Max is not supported.",
+      "author": "zucki",
+      "repository": "https://github.com/zucki/uc-intg-ambeo",
+      "categories": ["media-player", "audio"],
+      "features": ["media_player", "remote", "sensor", "select"],
+      "official": false,
+      "custom": true,
+      "supports_backup": false,
+      "driver_id": "ambeo_soundbar"
     },
     {
       "id": "uc-intg-hass",
