@@ -1628,6 +1628,18 @@
       "driver_id": "uc-intg-hyperion"
     },
     {
+      "id": "uc-intg-batocera",
+      "name": "Batocera Retro Control",
+      "description": "Batocera integration for Unfolded Circle Remote",
+      "author": "Ivor M",
+      "repository": "https://github.com/fattykidd/uc-intg-batocera",
+      "categories": ["media_player", "gaming"],
+      "features": ["media_player", "remote", "sensor"],
+      "official": false,
+      "custom": true,
+      "driver_id": "uc-intg-batocera"
+    },
+    {
       "id": "uc-intg-hass",
       "name": "Home Assistant",
       "description": "Integration for the Home Assistant smart home platform",
