@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "version": "1.0.0",
   "description": "Community custom integrations registry for Unfolded Circle Remote. Official integrations delivered with firmware are read-only and not managed by this registry.",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-18",
   "integrations": [
     {
       "id": "uc-intg-broadlink",
@@ -1364,6 +1364,34 @@
       "driver_id": "lumagen"
     },
     {
+      "id": "uc-intg-symphonyvp",
+      "name": "Symphony VP",
+      "description": "Integration for monitoring and controlling Symphony VP video processors",
+      "author": "joemacjr92",
+      "repository": "https://github.com/joemacjr92/uc-intg-symphonyvp",
+      "categories": ["video-processor"],
+      "features": ["remote", "sensor", "select", "number", "button", "webview"],
+      "official": false,
+      "custom": true,
+      "supports_backup": false,
+      "driver_id": "symphony_vp",
+      "asset_pattern": "intg-symphonyvp-.*-arm64\\.tar\\.gz$"
+    },
+    {
+      "id": "uc-intg-tesseract",
+      "name": "Tesseract VP",
+      "description": "Integration for monitoring and controlling Tesseract VP video processors",
+      "author": "joemacjr92",
+      "repository": "https://github.com/joemacjr92/uc-intg-tesseract",
+      "categories": ["video-processor"],
+      "features": ["sensor", "number", "select", "button"],
+      "official": false,
+      "custom": true,
+      "supports_backup": false,
+      "driver_id": "tesseract_vp",
+      "asset_pattern": "uc-intg-tesseract_vp-.*-aarch64\\.tar\\.gz$"
+    },
+    {
       "id": "uc-integration-fyta",
       "name": "FYTA plant sensors",
       "description": "Integration for FYTA plant sensors",
@@ -2098,6 +2126,12 @@
       "name": "Unfolded Circle",
       "description": "",
       "homepage": "https://www.unfoldedcircle.com",
+      "sponsorship_links": {}
+    },
+    {
+      "name": "Joe McMenimen",
+      "description": "",
+      "homepage": "https://github.com/joemacjr92",
       "sponsorship_links": {}
     }
   ]
