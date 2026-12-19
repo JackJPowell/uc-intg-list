@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "version": "1.0.0",
   "description": "Community custom integrations registry for Unfolded Circle Remote. Official integrations delivered with firmware are read-only and not managed by this registry.",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "integrations": [
     {
       "id": "uc-intg-broadlink",
@@ -1729,6 +1729,18 @@
       "official": false,
       "custom": true,
       "driver_id": "uc-intg-hyperion"
+    },
+    {
+      "id": "uc-intg-batocera",
+      "name": "Batocera Retro Control",
+      "description": "Batocera integration for Unfolded Circle Remote",
+      "author": "Ivor M",
+      "repository": "https://github.com/fattykidd/uc-intg-batocera",
+      "categories": ["media_player", "gaming"],
+      "features": ["media_player", "remote", "sensor"],
+      "official": false,
+      "custom": true,
+      "driver_id": "uc-intg-batocera"
     },
     {
       "id": "uc-intg-hass",
