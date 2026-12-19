@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "version": "1.0.0",
   "description": "Community custom integrations registry for Unfolded Circle Remote. Official integrations delivered with firmware are read-only and not managed by this registry.",
-  "last_updated": "2026-11-04",
+  "last_updated": "2026-12-18",
   "integrations": [
     {
       "id": "uc-intg-broadlink",
@@ -191,6 +191,19 @@
       "bootstrapper_asset_pattern": "uc-intg-bootstrapper.*\\.tar\\.gz"
     },
     {
+      "id": "uc-intg-daikin",
+      "name": "Daikin",
+      "description": "Control Daikin air conditioners and individual zones from your Unfolded Circle Remote",
+      "author": "Jack Powell",
+      "repository": "https://github.com/JackJPowell/uc-intg-daikin",
+      "categories": ["climate", "home-automation"],
+      "features": ["climate", "select", "switch", "sensor", "number"],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "driver_id": "daikin"
+    },
+    {
       "id": "uc-intg-anthemav",
       "name": "Anthem A/V Receivers",
       "description": "Anthem AV Receiver integration",
@@ -203,19 +216,6 @@
       "supports_backup": true,
       "backup_min_version": "2.0.1",
       "driver_id": "anthemav"
-    },
-    {
-      "id": "uc-intg-bond",
-      "name": "Bond Bridge",
-      "description": "Custom integration to control your Bond smart bridge via Unfolded Circle Remote",
-      "author": "Meir Miyara",
-      "repository": "https://github.com/mase1981/uc-intg-bond",
-      "categories": ["home-automation"],
-      "features": ["light", "switch", "cover"],
-      "official": false,
-      "custom": true,
-      "supports_backup": false,
-      "driver_id": "uc_intg_bond"
     },
     {
       "id": "uc-intg-cctv",
@@ -244,19 +244,6 @@
       "supports_backup": true,
       "backup_min_version": "2.0.0",
       "driver_id": "uc-intg-emby"
-    },
-    {
-      "id": "uc-intg-emotiva",
-      "name": "Emotiva",
-      "description": "Emotiva processor/amplifier integration",
-      "author": "Meir Miyara",
-      "repository": "https://github.com/mase1981/uc-intg-emotiva",
-      "categories": ["av-receiver"],
-      "features": ["media_player"],
-      "official": false,
-      "custom": true,
-      "supports_backup": false,
-      "driver_id": "emotiva"
     },
     {
       "id": "uc-intg-hdfury",
@@ -327,19 +314,6 @@
       "supports_backup": true,
       "backup_min_version": "2.0.0",
       "driver_id": "lmserver"
-    },
-    {
-      "id": "uc-intg-madvr",
-      "name": "MadVR",
-      "description": "MadVR video processor integration",
-      "author": "Meir Miyara",
-      "repository": "https://github.com/mase1981/uc-intg-madvr",
-      "categories": ["video-processor"],
-      "features": ["switch"],
-      "official": false,
-      "custom": true,
-      "supports_backup": false,
-      "driver_id": "madvr"
     },
     {
       "id": "uc-intg-musiccast",
@@ -452,19 +426,6 @@
       "driver_id": "spotify"
     },
     {
-      "id": "uc-intg-steam",
-      "name": "Steam",
-      "description": "Steam gaming platform integration",
-      "author": "Meir Miyara",
-      "repository": "https://github.com/mase1981/uc-intg-steam",
-      "categories": ["gaming"],
-      "features": ["sensor"],
-      "official": false,
-      "custom": true,
-      "supports_backup": false,
-      "driver_id": "uc-intg-steam"
-    },
-    {
       "id": "uc-intg-synology-system",
       "name": "Synology System",
       "description": "Synology NAS system integration",
@@ -474,7 +435,8 @@
       "features": ["sensor"],
       "official": false,
       "custom": true,
-      "supports_backup": false,
+      "supports_backup": true,
+      "backup_min_version": "2.0.0",
       "driver_id": "uc_synology_system"
     },
     {
@@ -573,32 +535,6 @@
       "supports_backup": true,
       "backup_min_version": "2.0.0",
       "driver_id": "jellyfin"
-    },
-    {
-      "id": "uc-intg-govee",
-      "name": "Govee",
-      "description": "Govee Smart Device Integration",
-      "author": "Meir Miyara",
-      "repository": "https://github.com/mase1981/uc-intg-govee",
-      "categories": ["home-automation"],
-      "features": ["light", "switch"],
-      "official": false,
-      "custom": true,
-      "supports_backup": false,
-      "driver_id": "govee"
-    },
-    {
-      "id": "uc-intg-vlcmedia",
-      "name": "VLC",
-      "description": "VLC Media Player Integration",
-      "author": "Meir Miyara",
-      "repository": "https://github.com/mase1981/uc-intg-vlcmedia",
-      "categories": ["media-player"],
-      "features": ["media_player"],
-      "official": false,
-      "custom": true,
-      "supports_backup": false,
-      "driver_id": "vlcmedia"
     },
     {
       "id": "uc-intg-panasonicviera",
@@ -756,32 +692,6 @@
       "supports_backup": true,
       "backup_min_version": "2.0.0",
       "driver_id": "uc-intg-epson-pj"
-    },
-    {
-      "id": "uc-intg-nanoleaf",
-      "name": "Nanoleaf Smart Lighting",
-      "description": "Integration for Nanoleaf lights",
-      "author": "Meir Miyara",
-      "repository": "https://github.com/mase1981/uc-intg-nanoleaf",
-      "categories": ["lighting"],
-      "features": ["lighting", "sensor"],
-      "official": false,
-      "custom": true,
-      "supports_backup": false,
-      "driver_id": "uc_intg_nanoleaf"
-    },
-    {
-      "id": "uc-intg-nasa",
-      "name": "NASA Mission Control",
-      "description": "Integration for NASA data feeds",
-      "author": "Meir Miyara",
-      "repository": "https://github.com/mase1981/uc-intg-nasa",
-      "categories": ["utility"],
-      "features": ["media_player"],
-      "official": false,
-      "custom": true,
-      "supports_backup": false,
-      "driver_id": "uc_intg_nasa"
     },
     {
       "id": "uc-intg-knx",
@@ -964,6 +874,118 @@
       "custom": true,
       "supports_backup": true,
       "driver_id": "sports"
+    },
+    {
+      "id": "uc-intg-bond",
+      "name": "Bond Bridge",
+      "description": "Custom integration to control your Bond smart bridge via Unfolded Circle Remote",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/uc-intg-bond",
+      "categories": ["home-automation"],
+      "features": ["light", "switch", "cover"],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "backup_min_version": "1.1.0",
+      "driver_id": "uc_intg_bond"
+    },
+    {
+      "id": "uc-intg-emotiva",
+      "name": "Emotiva",
+      "description": "Emotiva processor/amplifier integration",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/uc-intg-emotiva",
+      "categories": ["av-receiver"],
+      "features": ["media_player"],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "backup_min_version": "1.1.0",
+      "driver_id": "emotiva"
+    },
+    {
+      "id": "uc-intg-govee",
+      "name": "Govee",
+      "description": "Govee Smart Device Integration",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/uc-intg-govee",
+      "categories": ["home-automation"],
+      "features": ["light", "switch"],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "backup_min_version": "0.4.1",
+      "driver_id": "uc-intg-govee"
+    },
+    {
+      "id": "uc-intg-madvr",
+      "name": "MadVR",
+      "description": "MadVR video processor integration",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/uc-intg-madvr",
+      "categories": ["video-processor"],
+      "features": ["switch"],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "backup_min_version": "2.2.0",
+      "driver_id": "madvr"
+    },
+    {
+      "id": "uc-intg-nanoleaf",
+      "name": "Nanoleaf Smart Lighting",
+      "description": "Integration for Nanoleaf lights",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/uc-intg-nanoleaf",
+      "categories": ["lighting"],
+      "features": ["lighting", "sensor"],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "backup_min_version": "0.2.0",
+      "driver_id": "uc_intg_nanoleaf"
+    },
+    {
+      "id": "uc-intg-nasa",
+      "name": "NASA Mission Control",
+      "description": "Integration for NASA data feeds",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/uc-intg-nasa",
+      "categories": ["utility"],
+      "features": ["media_player"],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "backup_min_version": "0.2.0",
+      "driver_id": "uc_intg_nasa"
+    },
+    {
+      "id": "uc-intg-steam",
+      "name": "Steam",
+      "description": "Steam gaming platform integration",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/uc-intg-steam",
+      "categories": ["gaming"],
+      "features": ["sensor"],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "backup_min_version": "1.1.0",
+      "driver_id": "uc-intg-steam"
+    },
+    {
+      "id": "uc-intg-vlcmedia",
+      "name": "VLC",
+      "description": "VLC Media Player Integration",
+      "author": "Meir Miyara",
+      "repository": "https://github.com/mase1981/uc-intg-vlcmedia",
+      "categories": ["media-player"],
+      "features": ["media_player"],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "backup_min_version": "1.1.0",
+      "driver_id": "uc_intg_vlcmedia"
     },
     {
       "id": "uc-intg-stormaudio",
@@ -1342,6 +1364,34 @@
       "driver_id": "lumagen"
     },
     {
+      "id": "uc-intg-symphonyvp",
+      "name": "Symphony VP",
+      "description": "Integration for monitoring and controlling Symphony VP video processors",
+      "author": "joemacjr92",
+      "repository": "https://github.com/joemacjr92/uc-intg-symphonyvp",
+      "categories": ["video-processor"],
+      "features": ["remote", "sensor", "select", "number", "button", "webview"],
+      "official": false,
+      "custom": true,
+      "supports_backup": false,
+      "driver_id": "symphony_vp",
+      "asset_pattern": "intg-symphonyvp-.*-arm64\\.tar\\.gz$"
+    },
+    {
+      "id": "uc-intg-tesseract",
+      "name": "Tesseract VP",
+      "description": "Integration for monitoring and controlling Tesseract VP video processors",
+      "author": "joemacjr92",
+      "repository": "https://github.com/joemacjr92/uc-intg-tesseract",
+      "categories": ["video-processor"],
+      "features": ["sensor", "number", "select", "button"],
+      "official": false,
+      "custom": true,
+      "supports_backup": false,
+      "driver_id": "tesseract_vp",
+      "asset_pattern": "uc-intg-tesseract_vp-.*-aarch64\\.tar\\.gz$"
+    },
+    {
       "id": "uc-integration-fyta",
       "name": "FYTA plant sensors",
       "description": "Integration for FYTA plant sensors",
@@ -1525,6 +1575,19 @@
       "driver_id": "custom-select"
     },
     {
+      "id": "uc-intg-stream-view",
+      "name": "Stream View",
+      "description": "Display video streams on the remote using Web Views",
+      "author": "jstnjx",
+      "repository": "https://github.com/jstnjx/uc-intg-stream-view",
+      "categories": ["utility"],
+      "features": ["webview"],
+      "official": false,
+      "custom": true,
+      "supports_backup": false,
+      "driver_id": "stream_view"
+    },
+    {
       "id": "uc-intg-pegasus-bridge",
       "name": "Pegasus Bridge",
       "description": "Links the remote to Pegasus Hub, which runs integrations on a NAS or server so they don't use install slots or battery",
@@ -1578,6 +1641,24 @@
       "driver_id": "philips_titanos"
     },
     {
+      "id": "uc-intg-philips-titanos",
+      "name": "Philips Titan OS TV (Ambilight)",
+      "description": "Direct local-network control for Philips Titan OS televisions (JointSpace API 6), with Ambilight control",
+      "author": "hugbig",
+      "repository": "https://github.com/hugbig/uc-intg-philips-titanos",
+      "categories": [
+        "tv"
+      ],
+      "features": [
+        "remote"
+      ],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "backup_min_version": "1.0.0",
+      "driver_id": "philips_titanos_ambilight"
+    },
+    {
       "id": "uc-remote-self-control",
       "name": "Remote Self-Control",
       "description": "Page editor, smart controls and settings for the remote itself",
@@ -1613,6 +1694,28 @@
       "supports_backup": true,
       "backup_min_version": "0.0.1",
       "driver_id": "appletv_rs",
+      "asset_pattern": "-aarch64\\.tar\\.gz$"
+    },
+        {
+      "id": "uc-intg-denonmarantz-rs",
+      "name": "Denon and Marantz with HEOS",
+      "description": "Denon and Marantz integration with HEOS support",
+      "author": "theodicean",
+      "repository": "https://github.com/henrikwidlund/uc-intg-denonmarantz",
+      "categories": ["media-player", "streaming", "av-receiver", "audio"],
+      "features": [
+        "media_player",
+        "remote",
+        "select",
+        "sensor",
+        "switch",
+        "number"
+      ],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "backup_min_version": "0.0.1",
+      "driver_id": "denonavr_rs",
       "asset_pattern": "-aarch64\\.tar\\.gz$"
     },
     {
@@ -2026,10 +2129,23 @@
       "sponsorship_links": {}
     },
     {
+      "name": "hugbig",
+      "description": "",
+      "homepage": "https://www.github.com/hugbig",
+      "sponsorship_links": {}
+    },
+    {
       "name": "Unfolded Circle",
       "description": "",
       "homepage": "https://www.unfoldedcircle.com",
       "sponsorship_links": {}
+    },
+    {
+      "name": "Joe McMenimen",
+      "description": "",
+      "homepage": "https://github.com/joemacjr92",
+      "sponsorship_links": {}
     }
   ]
 }
+
