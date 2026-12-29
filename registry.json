@@ -1646,12 +1646,8 @@
       "description": "Direct local-network control for Philips Titan OS televisions (JointSpace API 6), with Ambilight control",
       "author": "hugbig",
       "repository": "https://github.com/hugbig/uc-intg-philips-titanos",
-      "categories": [
-        "tv"
-      ],
-      "features": [
-        "remote"
-      ],
+      "categories": ["tv"],
+      "features": ["remote"],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1665,7 +1661,14 @@
       "author": "Sat32blk",
       "repository": "https://github.com/Sat32blk/uc-remote-self-control",
       "categories": ["utility", "remote"],
-      "features": ["media_player", "light", "switch", "select", "sensor", "button"],
+      "features": [
+        "media_player",
+        "light",
+        "switch",
+        "select",
+        "sensor",
+        "button"
+      ],
       "official": false,
       "custom": true,
       "supports_backup": true,
@@ -1678,10 +1681,7 @@
       "description": "Apple TV integration with Siri voice control that can run next to the built-in one",
       "author": "theodicean",
       "repository": "https://github.com/henrikwidlund/uc-intg-appletv",
-      "categories": [
-        "tv",
-        "media-player"
-      ],
+      "categories": ["tv", "media-player"],
       "features": [
         "media_player",
         "remote",
@@ -1696,7 +1696,7 @@
       "driver_id": "appletv_rs",
       "asset_pattern": "-aarch64\\.tar\\.gz$"
     },
-        {
+    {
       "id": "uc-intg-denonmarantz-rs",
       "name": "Denon and Marantz with HEOS",
       "description": "Denon and Marantz integration with HEOS support",
@@ -1730,6 +1730,7 @@
       "custom": true,
       "driver_id": "uc-intg-hyperion"
     },
+    {
       "id": "uc-intg-batocera",
       "name": "Batocera Retro Control",
       "description": "Batocera integration for Unfolded Circle Remote",
@@ -1740,6 +1741,19 @@
       "official": false,
       "custom": true,
       "driver_id": "uc-intg-batocera"
+    },
+    {
+      "id": "uc-intg-harmony",
+      "name": "Logitech Harmony Hub",
+      "description": "Logitech Harmony Hub Integration",
+      "author": "pmaciocia",
+      "repository": "https://github.com/pmaciocia/uc-intg-harmony",
+      "categories": ["remote"],
+      "features": ["media_player", "remote"],
+      "official": false,
+      "custom": true,
+      "supports_backup": false,
+      "driver_id": "harmony"
     },
     {
       "id": "uc-intg-ambeo",
@@ -2164,6 +2178,11 @@
       "homepage": "https://github.com/zucki",
       "sponsorship_links": {}
     },
+    {
+      "name": "pmaciocia",
+      "description": "",
+      "homepage": "https://github.com/pmaciocia",
+      "sponsorship_links": {}
+    }
   ]
 }
-
