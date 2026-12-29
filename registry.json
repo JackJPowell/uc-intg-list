@@ -1730,7 +1730,6 @@
       "custom": true,
       "driver_id": "uc-intg-hyperion"
     },
-    {
       "id": "uc-intg-batocera",
       "name": "Batocera Retro Control",
       "description": "Batocera integration for Unfolded Circle Remote",
@@ -1741,6 +1740,19 @@
       "official": false,
       "custom": true,
       "driver_id": "uc-intg-batocera"
+    },
+    {
+      "id": "uc-intg-ambeo",
+      "name": "Sennheiser AMBEO Soundbar Plus and Mini",
+      "description": "Local control of the Sennheiser AMBEO Soundbar Plus and Mini, incl. the received audio format. The AMBEO Soundbar Max is not supported.",
+      "author": "zucki",
+      "repository": "https://github.com/zucki/uc-intg-ambeo",
+      "categories": ["media-player", "audio"],
+      "features": ["media_player", "remote", "sensor", "select"],
+      "official": false,
+      "custom": true,
+      "supports_backup": false,
+      "driver_id": "ambeo_soundbar"
     },
     {
       "id": "uc-intg-hass",
@@ -2145,7 +2157,13 @@
       "description": "",
       "homepage": "https://github.com/joemacjr92",
       "sponsorship_links": {}
-    }
+    },
+    {
+      "name": "Zucku",
+      "description": "",
+      "homepage": "https://github.com/zucki",
+      "sponsorship_links": {}
+    },
   ]
 }
 
