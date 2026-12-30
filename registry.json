@@ -204,6 +204,27 @@
       "driver_id": "daikin"
     },
     {
+      "id": "uc-intg-loxone",
+      "name": "Loxone",
+      "description": "Control loxone devices from your Unfolded Circle Remote",
+      "author": "Jack Powell",
+      "repository": "https://github.com/JackJPowell/uc-intg-loxone",
+      "categories": ["lighting", "home-automation"],
+      "features": [
+        "climate",
+        "switch",
+        "sensor",
+        "number",
+        "cover",
+        "light",
+        "media_player"
+      ],
+      "official": false,
+      "custom": true,
+      "supports_backup": true,
+      "driver_id": "loxone"
+    },
+    {
       "id": "uc-intg-anthemav",
       "name": "Anthem A/V Receivers",
       "description": "Anthem AV Receiver integration",
