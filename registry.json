@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "version": "1.0.0",
   "description": "Community custom integrations registry for Unfolded Circle Remote. Official integrations delivered with firmware are read-only and not managed by this registry.",
-  "last_updated": "2026-12-19",
+  "last_updated": "2027-01-01",
   "integrations": [
     {
       "id": "uc-intg-broadlink",
@@ -1790,6 +1790,19 @@
       "driver_id": "ambeo_soundbar"
     },
     {
+      "id": "uc-intg-pc-trackpad",
+      "name": "PC Trackpad",
+      "description": "Trackpad and keyboard for your computer on the Remote 3's screen, over Bluetooth or Wi-Fi. Needs firmware 2.14 or newer.",
+      "author": "andysub",
+      "repository": "https://github.com/andysub/Unfolded-track-pad",
+      "categories": ["utility"],
+      "features": ["webview", "remote", "media_player", "sensor"],
+      "official": false,
+      "custom": true,
+      "supports_backup": false,
+      "driver_id": "pc_trackpad"
+    },
+    {
       "id": "uc-intg-hass",
       "name": "Home Assistant",
       "description": "Integration for the Home Assistant smart home platform",
@@ -2203,6 +2216,12 @@
       "name": "pmaciocia",
       "description": "",
       "homepage": "https://github.com/pmaciocia",
+      "sponsorship_links": {}
+    },
+    {
+      "name": "andysub",
+      "description": "",
+      "homepage": "https://github.com/andysub",
       "sponsorship_links": {}
     }
   ]
